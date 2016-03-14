@@ -1,5 +1,5 @@
 ## Get Rosette API Access
-Before you start, make sure you have a Rosette API key. Head to [developer.rosette.com](http://developer.rosette.com) to start your 30-day trial of the Rosette API. Check out the documentation first, then find your **API key** in your developer portal and make sure it is passed in as a parameter every time your code opens an API connection. 
+You'll need a Rosette API key to start. Head to [developer.rosette.com](http://developer.rosette.com) to start your 30-day trial of the Rosette API. Check out the documentation first, then find your **API key** in your developer portal and pass it in as a parameter every time your code opens an API connection. 
 
 ## Install from NPM
 Install the module with: `npm install rosette-api`
