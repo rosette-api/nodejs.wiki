@@ -1,0 +1,2 @@
+## Node.js Client Binding for the Rosette API
+Welcome! This is the repo for the Node.js client binding for the [Rosette API](https://developer.rosette.com). Our goal is to make it as easy as possible for a Javascript developer to take advantage of the text analytics capabilities of the Rosette API.
