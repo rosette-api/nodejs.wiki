@@ -25,7 +25,7 @@ api.rosette(endpoint, function(err, res){
 Voila! You should see the JSON output from the server indicating Spanish as the top result.
 
 ## Additional Examples
-See [examples](examples) for how to call each Rosette API endpoint using the binding. If you are familiar with [Docker](https://www.docker.com/), see the [[docker directory|docker]] for a docker image to run all the examples.
+See [examples](examples) for how to call each Rosette API endpoint using the binding. If you are familiar with [Docker](https://www.docker.com/), see the [docker directory](https://github.com/rosette-api/nodejs/tree/develop/docker) for a docker image to run all the examples.
 
 ## Additional Information
 See [Rosette API site](https://developer.rosette.com/) or [Rosette API Support](http://support.rosette.com).
