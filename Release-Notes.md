@@ -2,7 +2,7 @@
 These are modifications since the previous release that require changes in your calls to the binding.
 
 ### 1.0.0 ###
-*  
+*  To send a file to the Rosette API, the nodejs binding now depends on an npm module called `multipart-stream`. Run `npm install` to install this to the node modules folder.
 
 
 ## Internal Changes ##
