@@ -1,6 +1,7 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
 ### 1.1.4 (Develop) ###
+* customHeaders parameter
 
 ### 1.1.3 ###
 * Get/Set options
