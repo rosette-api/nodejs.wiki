@@ -21,6 +21,7 @@ These are modifications since the previous release that require changes in your 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
 ### 1.1.4 (Develop) ###
+* Added filter to prevent internal-only parameters from being passed to the server
 
 ### 1.1.0 ###
 * Removed mock-data files
