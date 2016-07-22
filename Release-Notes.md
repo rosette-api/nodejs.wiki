@@ -1,6 +1,8 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
-### 1.1.4 (Develop) ###
+### 1.2.1 (Develop)
+
+### 1.2.0 ###
 * customHeaders parameter
 * Binding reflects unification of `/entities` and `/entities/linked` endpoints; `/entities` returns a new response model which includes QIDs by default
 * `linked` parameter is not available anymore
@@ -20,7 +22,9 @@ These are modifications since the previous release that require changes in your 
 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
-### 1.1.4 (Develop) ###
+### 1.2.1 ###
+
+### 1.2.0 ###
 * Added filter to prevent internal-only parameters from being passed to the server
 
 ### 1.1.0 ###
