@@ -1,6 +1,8 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
-### 1.2.1 (Develop)
+### 1.3.1 (Develop) ###
+### 1.3.0 ###
+* Added text-embedding endpoint
 
 ### 1.2.0 ###
 * customHeaders parameter
@@ -22,7 +24,10 @@ These are modifications since the previous release that require changes in your 
 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
-### 1.2.1 ###
+### 1.3.1 (Develop) ###
+### 1.3.0 ###
+* HTTP client reuse
+* Max connections set to response concurrency
 
 ### 1.2.0 ###
 * Added filter to prevent internal-only parameters from being passed to the server
