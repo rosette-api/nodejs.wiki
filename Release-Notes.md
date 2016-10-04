@@ -3,6 +3,7 @@ These are modifications since the previous release that require changes in your 
 ### 1.3.1 (Develop) ###
 * removed parameters._maxRetries
 * removed parameters._msinterval
+
 ### 1.3.0 ###
 * Added text-embedding endpoint
 
@@ -30,6 +31,7 @@ These changes should not require modifications to your bindings calls, but repre
 * removed 429 check and retry
 * removed parameters._maxRetries
 * removed parameters._msinterval
+
 ### 1.3.0 ###
 * HTTP client reuse
 * Max connections set to response concurrency
