@@ -1,8 +1,10 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
-### 1.3.1 (Develop) ###
+### 1.4.1 (Develop) ###
+### 1.4.0 ###
 * removed parameters._maxRetries
 * removed parameters._msinterval
+* Added syntaxDependencies endpoint
 
 ### 1.3.0 ###
 * Added text-embedding endpoint
@@ -27,7 +29,8 @@ These are modifications since the previous release that require changes in your 
 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
-### 1.3.1 (Develop) ###
+### 1.4.1 (Develop) ###
+### 1.4.0 ###
 * removed 429 check and retry
 * removed parameters._maxRetries
 * removed parameters._msinterval
