@@ -1,6 +1,9 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
 ### 1.4.1 (Develop) ###
+* Added support for url parameters, aka query parameters.  Example: api.parameters.urlParameters = {output: "rosette"};
+* Removed entities/linked code and example
+
 ### 1.4.0 ###
 * removed parameters._maxRetries
 * removed parameters._msinterval
