@@ -1,6 +1,6 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
-### 1.4.1 (Develop) ###
+### 1.5.1 (Develop) ###
 ### 1.5.0 ###
 * Added support for url parameters, aka query parameters.  Example: 
   ```api.parameters.urlParameters = {output: "rosette"};```
