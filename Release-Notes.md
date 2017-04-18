@@ -1,6 +1,9 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
 ### 1.5.1 (Develop) ###
+* Added nameDeduplication endpoint
+* Added transliteration endpoint
+
 ### 1.5.0 ###
 * Added support for url parameters, aka query parameters.  Example: 
   ```api.parameters.urlParameters = {output: "rosette"};```
@@ -35,6 +38,8 @@ These are modifications since the previous release that require changes in your 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
 ### 1.5.1 (Develop) ###
+* Added examples and unit tests for nameDeduplication and transliteration
+* Updated the name_* endpoints to not accept documentFile (they never should have)
 
 ### 1.4.0 ###
 * removed 429 check and retry
