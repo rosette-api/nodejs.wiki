@@ -1,6 +1,8 @@
-## Critical Changes ##
-These are modifications since the previous release that require changes in your calls to the binding.
-### 1.5.1 (Develop) ###
+## API Changes ##
+These are modifications since the previous release that may require changes in your calls to the binding.
+### 1.7.1 (Develop) ###
+
+### 1.7.0 ###
 * Added nameDeduplication endpoint
 * Added transliteration endpoint
 
@@ -37,7 +39,9 @@ These are modifications since the previous release that require changes in your 
 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
-### 1.5.1 (Develop) ###
+### 1.7.1 (Develop) ###
+
+### 1.7.0 ###
 * Added examples and unit tests for nameDeduplication and transliteration
 * Updated the name_* endpoints to not accept documentFile (they never should have)
 
