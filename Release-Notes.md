@@ -1,5 +1,8 @@
 ## API Changes ##
 These are modifications since the previous release that may require changes in your calls to the binding.
+### 1.12.2 ###
+* Fix content-from-file bug in entities, vectors, syntax dependencies and embeddings.
+
 ### 1.12.1 ###
 * New Similar Terms endpoint `/semantics/similar` 
 * New Similar Terms example
