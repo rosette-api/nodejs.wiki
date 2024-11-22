@@ -1,6 +1,15 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.31.0 (22 November 2024)
+* Rebranding Rosette -> Analytics
+* Use new url and api key header.
+* Add support for `/events`
+* Add support for `/record-similarity`
+* Dependency upgrades
+* Set supported versions to "18", "20", "22" & "23"
+* Code smells, refactoring, deprecations
+
 ### 1.14.4
 * Support unfielded addresses and update address example for /address-similarity
 
